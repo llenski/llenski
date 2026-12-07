@@ -18,6 +18,7 @@ Backend developer focused on Java, Spring Boot, REST APIs and clean, well-tested
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
@@ -26,13 +27,13 @@ Backend developer focused on Java, Spring Boot, REST APIs and clean, well-tested
 
 | Project | What it shows |
 | --- | --- |
-| [**order-api**](https://github.com/llenski/order-api) | Professional Order Management API: Clean Architecture, SOLID, Factory + Strategy patterns, state machine, JPA, JWT security, Flyway-ready structure, OpenAPI, Docker + PostgreSQL, GitHub Actions CI. |
+| [**order-api**](https://github.com/llenski/order-api) | Professional Order Management API: Clean Architecture, SOLID, Factory + Strategy patterns, state machine, JPA, JWT security, OpenAPI, Docker + PostgreSQL, GitHub Actions CI. |
 | [**task-api**](https://github.com/llenski/task-api) | REST API in Spring Boot: task CRUD with validation, centralised exception handling, JPA/H2 and JUnit + MockMvc tests. |
 
-## 📊 GitHub Stats
+## 📜 Certifications
 
-![Leandro's GitHub stats](https://github-readme-stats.vercel.app/api?username=llenski&show_icons=true&theme=dark&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=llenski&layout=compact&theme=dark&hide_border=true)
+- **AWS Certified Cloud Practitioner** — Amazon Web Services
+- **ACTIVATE AI Foundation Badge** — Capgemini (Sep 2026)
 
 ## 📫 Contact
 
